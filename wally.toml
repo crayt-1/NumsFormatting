@@ -1,8 +1,7 @@
 [package]
-name = "Crayt/numsformatting"
-version = "0.1.0"
+name = "crayt-1/numsformatting"
+version = "1.0.0"
 registry = "https://github.com/UpliftGames/wally-index"
-authors = "Crayt110@gmail.com"
 realm = "shared"
 
 [dependencies]
